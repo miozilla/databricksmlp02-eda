@@ -11,3 +11,6 @@ databricksmlp02-eda : | Exploratory Data Analysis (EDA) &amp; Feature Engineerin
 
 
 ## Exploratory Data Analysis (EDA) & Feature Engineering 
+...ci/cd in progress...
+
+![databricksmlp02-eda000.png](./media/databricksmlp02-eda000.png)
